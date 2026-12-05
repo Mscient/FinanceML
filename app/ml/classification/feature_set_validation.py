@@ -107,12 +107,13 @@ def validate_feature_sets(fv, target, feature_sets):
     print(f"\n{'='*50}")
     print(f"TARGET: {target}")
     print(f"{'='*50}")
+    
     set_names = list(feature_sets.keys())
     splits = {}
     for name, cols in feature_sets.items():
         splits[name] = fv.validation(cols, target)
 
-    # ── Logistic Regression 
+    # Logistic Regression 
     print(f"\n--- Logistic Regression | target={target} ---")
     logistic = LogisticRegressionModel()
     for name in set_names:
@@ -125,7 +126,7 @@ def validate_feature_sets(fv, target, feature_sets):
         
 
 
-    # ── Random Forest   
+    # Random Forest   
     print(f"--- Random Forest       | target={target} ---")
     random = Random()
     for name in set_names:

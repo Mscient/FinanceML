@@ -225,9 +225,9 @@ class Select_feature:
 
     def run(self, target):
 
-        print("\n======================================")
+         
         print(f"TARGET: {target}")
-        print("======================================")
+      
 
         X, y = self.load_target(target)
         print("Shape:", X.shape)
